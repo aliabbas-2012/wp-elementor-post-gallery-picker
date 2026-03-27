@@ -1,0 +1,57 @@
+.pgp-admin-gallery-list {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pgp-admin-gallery-item {
+  display: flex;
+  gap: 10px;
+  border: 1px solid #dcdcde;
+  border-radius: 4px;
+  background: #fff;
+  padding: 8px;
+}
+
+.pgp-admin-gallery-thumb {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.pgp-admin-gallery-meta {
+  min-width: 0;
+}
+
+.pgp-admin-gallery-title {
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.pgp-admin-gallery-caption {
+  color: #50575e;
+  font-style: italic;
+  margin-bottom: 2px;
+}
+
+.pgp-admin-gallery-description {
+  color: #50575e;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.pgp-admin-gallery-html-label {
+  display: block;
+  margin: 8px 0 4px;
+  font-weight: 600;
+}
+
+.pgp-admin-gallery-html {
+  width: 100%;
+  min-height: 68px;
+  resize: vertical;
+}

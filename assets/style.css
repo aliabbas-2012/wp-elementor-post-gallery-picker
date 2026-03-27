@@ -1,0 +1,61 @@
+/* Scoped list-style frontend output for PGP gallery only */
+.pgp-media-gallery {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pgp-media-gallery-item {
+  margin: 0;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  border: 1px solid #e6e6e6;
+  border-radius: 6px;
+  background: #fff;
+  padding: 10px;
+}
+
+.pgp-media-gallery-item img {
+  width: 140px;
+  min-width: 140px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.pgp-media-gallery-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.pgp-media-gallery-caption {
+  margin: 0 0 6px;
+  font-style: italic;
+  color: #222;
+}
+
+.pgp-media-gallery-description {
+  margin: 0;
+  color: #4b4b4b;
+  line-height: 1.45;
+}
+
+.pgp-media-gallery-description p {
+  margin: 0 0 8px;
+}
+
+@media (max-width: 600px) {
+  .pgp-media-gallery-item {
+    flex-direction: column;
+  }
+
+  .pgp-media-gallery-item img {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+  }
+}
